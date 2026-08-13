@@ -250,7 +250,7 @@ Page {
         SilicaGridView {
             id: listView
             anchors.fill: parent
-            cellWidth: isLandscape
+            cellWidth: mainPage.isLandscape
                        && screenRatio >= 2 ? parent.width / 2 : parent.width
             cellHeight: Theme.paddingLarge * 8
             //cellHeight: container.height
