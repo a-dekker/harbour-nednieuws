@@ -9,8 +9,8 @@ Name:       harbour-nednieuws
 # << macros
 
 Summary:    NedNieuws
-Version:    1.3.9
-Release:    2
+Version:    1.3.10
+Release:    1
 Group:      Qt/Qt
 License:    GPLv3
 BuildArch:  noarch

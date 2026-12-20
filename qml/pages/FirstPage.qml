@@ -283,7 +283,10 @@ Page {
         SilicaFlickable {
             id: columnFlickable
             anchors.fill: parent
-            anchors.margins: Theme.paddingLarge
+            anchors.topMargin: Screen.hasCutouts && isPortrait ? Theme.paddingLarge * 2 : Theme.paddingLarge
+            anchors.leftMargin: Theme.paddingLarge
+            anchors.rightMargin: Theme.paddingLarge
+            anchors.bottomMargin: Theme.paddingSmall
 
             contentHeight: column.height
 
